@@ -1,0 +1,14 @@
+# Java 编译产物
+*.class
+
+# 构建目录
+build/
+dist/
+
+# 临时目录
+tmp/
+
+# IDE 文件
+.idea/
+*.iml
+.vscode/
